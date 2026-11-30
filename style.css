@@ -192,6 +192,11 @@ html[data-lang="en"] [lang="fr"]:not(html) { display: none !important; }
 .aligned .interests ul { flex: 1; display: flex; flex-direction: column; justify-content: space-between; }
 .aligned .interests li:last-child { margin-bottom: 0; }
 
+/* Paragraphes justifiés ; les puces restent à gauche pour éviter les grands blancs */
+.section > p:not(.center), .aligned p, .timeline p:not(.tags):not(.role), .card > p:not(.proof), .asset p {
+  text-align: justify; hyphens: auto;
+}
+
 /* Espace entre les colonnes */
 .grid-2.aligned { column-gap: 4.5rem; }
 .parcours-cols { column-gap: 5rem; }
