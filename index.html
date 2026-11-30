@@ -48,9 +48,9 @@
 
   <!-- À PROPOS -->
   <section class="section" id="apropos">
-    <h2><span lang="fr">À propos</span><span lang="en">About me</span></h2>
-    <div class="grid-2">
+    <div class="grid-2 aligned">
       <div>
+        <h2><span lang="fr">À propos</span><span lang="en">About me</span></h2>
         <p lang="fr">J'ai 19 ans et je suis en 1<sup>re</sup> année de BUT Réseaux et Télécommunications à l'IUT de Créteil-Vitry (UPEC). Je suis aussi auto-entrepreneur : avec <b>Miller Development</b>, je crée des sites web, des serveurs de jeu FiveM et des bots Discord, et j'héberge les services de mes clients 24 h/24.</p>
         <p lang="fr">J'ai commencé à programmer à 13 ans, en autodidacte. Plus de 30 projets plus tard, j'ai appris la patience, à chercher des solutions par moi-même et à livrer des projets solides. J'utilise les outils d'IA pour aller plus vite, mais je garde toujours la main sur la qualité du code.</p>
         <p lang="en">I am 19 and a first-year student in the Networks and Telecommunications Bachelor (BUT R&amp;T) at IUT Créteil-Vitry. I also run my own business, <b>Miller Development</b>: I build websites, FiveM game servers and Discord bots, and I host my clients' services 24/7.</p>
@@ -70,6 +70,8 @@
   <section class="section alt" id="parcours">
     <h2><span lang="fr">Parcours</span><span lang="en">Background</span></h2>
 
+    <div class="parcours-cols">
+    <div>
     <h3><span lang="fr">Expériences</span><span lang="en">Experience</span></h3>
     <ol class="timeline">
       <li>
@@ -109,6 +111,8 @@
       </li>
     </ol>
 
+    </div>
+    <div>
     <h3><span lang="fr">Formation</span><span lang="en">Education</span></h3>
     <ol class="timeline">
       <li>
@@ -123,6 +127,8 @@
         <p><span lang="fr">Projets : drone roulant pour la restauration, drone volant pour la surveillance des forêts.</span><span lang="en">Projects: a rolling drone for restaurant service and a flying drone for forest monitoring.</span></p>
       </li>
     </ol>
+    </div>
+    </div>
   </section>
 
   <!-- COMPÉTENCES -->
@@ -192,9 +198,9 @@
 
   <!-- PROJET PRO -->
   <section class="section" id="projet">
-    <h2><span lang="fr">Projet professionnel</span><span lang="en">Career goals</span></h2>
-    <div class="grid-2">
+    <div class="grid-2 aligned">
       <div>
+        <h2><span lang="fr">Projet professionnel</span><span lang="en">Career goals</span></h2>
         <p lang="fr">Mon objectif est de <b>faire grandir Miller Development</b> grâce à ce que j'apprends en BUT R&amp;T. Aujourd'hui, j'héberge des sites et des serveurs pour mes clients. Je veux savoir <b>sécuriser une infrastructure de bout en bout</b> : systèmes, réseaux et applications.</p>
         <p lang="fr">J'ai choisi R&amp;T pour apprendre à protéger une infrastructure contre les <b>attaques DDoS</b> et le <b>vol de données</b> sur un système ou un site web. Une alternance me permettrait de mettre ces compétences en pratique en entreprise, tout en apportant mon expérience du développement et de l'hébergement.</p>
         <p lang="en">My goal is to <b>grow Miller Development</b> with what I learn in the R&amp;T programme. I already host websites and servers for my clients, and I want to be able to <b>secure an infrastructure from end to end</b>: systems, networks and applications.</p>
@@ -223,26 +229,30 @@
   <!-- CONTACT -->
   <section class="section" id="contact">
     <h2>Contact</h2>
-    <p class="center">
-      <span lang="fr">Une alternance, un projet, une question ? Écrivez-moi.</span>
-      <span lang="en">A work-study offer, a project or a question? Get in touch.</span>
-    </p>
-    <ul class="contact">
-      <li><a href="mailto:david.gomes.94700@gmail.com">✉ david.gomes.94700@gmail.com</a></li>
-      <li><a href="https://www.linkedin.com/in/david-gomes-miller" target="_blank" rel="noopener">in LinkedIn</a></li>
-      <li><a href="https://www.miller-development.fr" target="_blank" rel="noopener">🌐 miller-development.fr</a></li>
-      <!-- Remplacer NOM_UTILISATEUR par ton identifiant GitHub -->
-      <li><a href="https://github.com/Gomes-David" target="_blank" rel="noopener">⌥ GitHub</a></li>
-      <!-- Remplacer par l'adresse de ton site WordPress -->
-      <li><a href="https://gomesdavidrt.wordpress.com" target="_blank" rel="noopener">W <span lang="fr">Site WordPress</span><span lang="en">WordPress site</span></a></li>
-    </ul>
+    <div class="contact-grid">
+      <div class="contact-main">
+        <p>
+          <span lang="fr">Une alternance, un projet, une question ? Écrivez-moi.</span>
+          <span lang="en">A work-study offer, a project or a question? Get in touch.</span>
+        </p>
+        <a class="contact-mail" href="mailto:david.gomes.94700@gmail.com"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>david.gomes.94700@gmail.com</span></a>
+      </div>
+      <ul class="contact">
+        <li><a href="https://www.linkedin.com/in/david-gomes-miller" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>LinkedIn</span></a></li>
+        <li><a href="https://github.com/Gomes-David" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><span>GitHub</span></a></li>
+        <li><a href="https://www.miller-development.fr" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span>miller-development.fr</span></a></li>
+        <li><a href="https://gomesdavidrt.wordpress.com" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M7 13h10M7 16h6"/></svg><span><span lang="fr">Site WordPress</span><span lang="en">WordPress site</span></span></a></li>
+      </ul>
+    </div>
   </section>
 
 </main>
 
 <footer class="footer">
+  <div class="footer-inner">
   <p>© 2026 David Gomes — SAÉ 1.4, IUT de Créteil-Vitry</p>
   <p class="small"><span lang="fr">Site statique hébergé sur GitHub Pages. Aucune donnée personnelle n'est collectée.</span><span lang="en">Static site hosted on GitHub Pages. No personal data is collected.</span></p>
+  </div>
 </footer>
 
 <script src="script.js"></script>
